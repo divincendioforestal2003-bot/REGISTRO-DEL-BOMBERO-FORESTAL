@@ -285,12 +285,14 @@ const form = $('#form');
 
 function codOk(v){ const m = v.match(/^(BF)?(\d{1,5})\/(\d{4})$/); return !!m && +m[2] > 0 && +m[3] >= 1978 && +m[3] <= new Date().getFullYear(); }
 const codCorto = v => { const m = v.match(/^(BF)?(\d{1,5})\/(\d{4})$/); return m ? (m[1]||'')+m[2]+'/'+m[3].slice(2) : v; };
+function ciaLugar(n){ const c = document.querySelector(`.cia3[data-for="${n}"]`); if (!c || c.classList.contains('hidden')) return { ciaDepto:'', ciaCiudad:'' };
+ return { ciaDepto: c.querySelector('[data-k=dep]').value, ciaCiudad: c.querySelector('[data-k=ciu]').value }; }
 function ciudad(){ const v = $('#selCiudad').value; return v === OTRA ? $('#ciudadOtra').value.trim() : v; }
 function record(){
- if (gate === 'NO') return { cursoForestal:'NO', nombre:F('nombreNo').replace(/\s+/g,' '), codigo:codCorto(F('codigoNo')), compania:F('companiaNo'), tel:digits(F('telNo')) };
+ if (gate === 'NO') return { cursoForestal:'NO', nombre:F('nombreNo').replace(/\s+/g,' '), codigo:codCorto(F('codigoNo')), compania:F('companiaNo'), ...ciaLugar('companiaNo'), tel:digits(F('telNo')) };
  const R = ['CBF'], P = [], det = { CBF: { anio:F('cbfAnio'), lugar:F('cbfLugar') } }; LISTA.forEach(([v]) => (hechos[v] ? R : P).push(v));
  return { cursoForestal:'SI', nombre:F('nombre').replace(/\s+/g,' '), ci:digits(F('ci')), nac:F('nac'), tel:digits(F('tel')), email:F('email').toLowerCase(),
-  depto:F('depto'), ciudad:ciudad(), pasaporte, antecedentes, categoria, codigo:codCorto(F('codigo')), compania:F('compania'), realizados:R, pendientes:P, det };
+  depto:F('depto'), ciudad:ciudad(), pasaporte, antecedentes, categoria, codigo:codCorto(F('codigo')), compania:F('compania'), ...ciaLugar('compania'), realizados:R, pendientes:P, det };
 }
 
 /* ---- ficha (solo para verificar en pantalla) ---- */
@@ -411,7 +413,8 @@ window.addEventListener('beforeunload', e => { if (enviando){ e.preventDefault()
 /* ---- compañías desde la hoja "Compañias" ---- */
 let CIAS = null;
 const uniq = a => [...new Set(a)].sort((x,y) => x.localeCompare(y,'es',{numeric:true}));
-const opts = (arr, ph) => `<option value="">${ph}</option>` + arr.map(v => `<option>${esc(v)}</option>`).join('');
+const opts = (arr, ph) => `<option value="">${ph}</option>` + arr.map(v => `<option value="${esc(v)}">${esc(v)}</option>`).join('');
+const limpio = v => String(v ?? '').normalize('NFC').replace(/[\s\u00a0]+/g,' ').trim();
 function ciaFallback(){ $$('.cia3').forEach(c => { c.classList.add('hidden'); form.elements[c.dataset.for].classList.remove('hidden'); }); }
 function ciaInit(){
  $$('.cia3').forEach(c => { const [dep, ciu, cia] = ['dep','ciu','cia'].map(k => c.querySelector(`[data-k=${k}]`)), out = form.elements[c.dataset.for];
@@ -431,7 +434,7 @@ function ciaInit(){
 (async () => {
  try { const ctrl = new AbortController(); setTimeout(() => ctrl.abort(), 15000);
   const j = await (await fetch(CONFIG.SCRIPT_URL + '?accion=companias', {signal:ctrl.signal})).json();
-  CIAS = (j.companias || []).filter(x => x.depto && x.ciudad && x.compania);
+  CIAS = (j.companias || []).map(x => ({ depto:limpio(x.depto), ciudad:limpio(x.ciudad), compania:limpio(x.compania) })).filter(x => x.depto && x.ciudad && x.compania);
   if (!CIAS.length) throw 0; ciaInit();
  } catch { ciaFallback(); }
 })();
