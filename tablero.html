@@ -105,6 +105,49 @@ dialog::backdrop{background:rgb(0 0 0/.55)}
 .ficha .cap h4{margin:10px 0 6px;font:700 16px "Barlow Condensed",Barlow,sans-serif}
 .ficha .cl{display:flex;flex-wrap:wrap;gap:6px}.ficha .c{border-radius:6px;padding:3px 9px;font-size:13px;background:#e4efe7;color:#00552d}.ficha .c.p{background:#fffbe0;border:1.5px dashed #c9a800;color:#6b5a00}
 @media(max-width:600px){.ficha dl{grid-template-columns:repeat(2,minmax(0,1fr))}.hb{grid-template-columns:minmax(70px,110px) minmax(0,1fr) auto}.top .meta{margin-left:0}}
+.infs{display:flex;align-items:center;justify-content:space-between;gap:12px 20px;flex-wrap:wrap;margin-top:14px}.infs .sub{margin:0}
+.infb{display:flex;gap:10px;flex-wrap:wrap}.infb .btn{min-height:48px;font-size:16px}.btn.y{background:var(--yellow);color:#18231b}.btn.o{background:#c99400;color:#fff}
+/* informe (siempre en papel claro) */
+.repbar{display:flex;gap:8px;justify-content:space-between;flex-wrap:wrap;margin-bottom:14px}
+.rep{background:#fff;color:#18231b;border:1px solid #d9ddd3;border-radius:14px;padding:0 0 26px;overflow:hidden;font-size:14px}
+.rep .rh{background:#00552d;color:#fff;border-bottom:6px solid #fed700;padding:18px 26px;display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+.rep .rh img{width:64px}.rep .rh .a{font:700 22px/1.05 "Barlow Condensed",Barlow,sans-serif}.rep .rh .b{font:700 17px/1.1 "Barlow Condensed",Barlow,sans-serif;color:#fed700}
+.rep .rh .c{font-size:13px;color:#d6e6da;margin-top:4px}.rep .rh .d{margin-left:auto;text-align:right;font-size:13px;color:#d6e6da}
+.rep .rh h1{font:700 clamp(24px,3.4vw,32px)/1.05 "Barlow Condensed",Barlow,sans-serif;color:#fff;letter-spacing:0;margin:0 0 2px}
+.rep section{padding:0 26px}
+.rep h2{font-size:27px;color:#00552d;margin:28px 0 4px;padding-bottom:6px;border-bottom:3px solid #fed700}
+.rep h3{font-size:20px;margin:18px 0 4px;color:#18231b}.rep h4{font:700 16px "Barlow Condensed",Barlow,sans-serif;margin:12px 0 4px}
+.rep .note{color:#566357;font-size:13px;margin:4px 0 10px}.rep p{margin:6px 0}
+.rks{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:12px 0}
+.rk{border:1px solid #e1e5dc;border-radius:10px;padding:8px 11px}.rk .l{font-size:12px;color:#566357}.rk .v{font:700 27px/1.1 "Barlow Condensed",Barlow,sans-serif}.rk .s{font-size:11.5px;color:#566357}
+.rk.y{background:#fffbe0;border-color:#e8d36a}
+.rep table.rt{width:100%;min-width:0;border-collapse:collapse;font-size:12.5px;margin:6px 0 12px}
+.rt th{cursor:default;color:#566357;border-bottom:1.5px solid #cfd5c8;padding:5px 6px;white-space:normal;vertical-align:bottom}
+.rt td{padding:5px 6px;border-bottom:1px solid #eceee8;vertical-align:top}
+.rt .n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.rt tbody tr{cursor:default}.rt tbody tr:hover{background:none}
+.rt tr.gh td{background:#e4efe7;color:#00552d;font-weight:700;font-size:13px;padding:6px 8px;border-bottom:0}.rt tr.gh span{font-weight:500;color:#566357}
+#tbl tr.gh{cursor:default}#tbl tr.gh:hover{background:none}#tbl tr.gh td{background:color-mix(in srgb,var(--s1) 13%,var(--panel));font-weight:700;padding:7px 8px}#tbl tr.gh span{font-weight:500;color:var(--muted)}
+.rt tr.tot td{font-weight:700;border-top:1.5px solid #cfd5c8;border-bottom:0}
+.rbar{display:inline-block;width:80px;height:8px;background:#eef0ea;border-radius:4px;overflow:hidden;vertical-align:middle;margin-left:6px}.rbar span{display:block;height:100%;background:#1f7a45}
+.rep .tg{display:inline-block;border-radius:5px;padding:0 6px;font-size:11.5px;font-weight:600;background:#fffbe0;border:1px dashed #c9a800;color:#6b5a00;margin:1px 2px 1px 0}
+.rch{margin:6px 0 12px}.rr{display:grid;grid-template-columns:minmax(90px,200px) minmax(0,1fr) 80px;gap:8px;align-items:center;padding:3px 0;font-size:12.5px}
+.rr .rn{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.rr .rv{text-align:right;font-variant-numeric:tabular-nums;color:#566357;white-space:nowrap}
+.rtk{display:flex;height:13px;background:#eef0ea;border-radius:3px;overflow:hidden}.rtk span{display:block;height:100%}
+.rleg{display:flex;gap:14px;font-size:12px;margin:2px 0 6px;color:#566357}.rleg i{display:inline-block;width:11px;height:11px;border-radius:3px;margin-right:5px;vertical-align:-1px}
+.rk.txt .v{font-size:19px;line-height:1.2;padding:4px 0 2px}
+.recs{margin:6px 0 4px;padding-left:20px}.recs li{margin:5px 0}
+.dep{border-top:2px solid #e1e5dc;margin-top:22px}
+.rep .two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px}
+@media(max-width:760px){.rks{grid-template-columns:repeat(2,minmax(0,1fr))}.rep .two{grid-template-columns:minmax(0,1fr)}.rep section{padding:0 14px}.rep .rh .d{margin-left:0;text-align:left}}
+@media print{
+ @page{size:A4;margin:12mm}
+ *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ body{background:#fff}header.top,.noprint,#app,#login,#tip,dialog{display:none!important}
+ main{padding:0;max-width:none}.rep{border:0;border-radius:0;font-size:12px}.rep section{padding:0 4px}
+ .rep section.brk{break-before:page}.rep h2,.rep h3,.rep h4{break-after:avoid}.rt tr,.rk,.recs li{break-inside:avoid}.rt tr.gh{break-after:avoid}.rt thead{display:table-header-group}
+ .rks{grid-template-columns:repeat(4,minmax(0,1fr))}.rep .two{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+}
 </style>
 </head>
 <body>
@@ -138,7 +181,9 @@ dialog::backdrop{background:rgb(0 0 0/.55)}
    <div class="chips" id="chips"></div>
   </section>
 
-  <section class="kpis" id="kpis"></section>
+  <section class="card infs"><div><h3>Informes</h3><p class="sub">Se arman con todos los datos de la hoja, sin importar los filtros. Después podés imprimirlos o guardarlos en PDF.</p></div>
+    <div class="infb"><button type="button" class="btn" id="bInfGen">Informe general</button><button type="button" class="btn y" id="bInfFoco">Informe pasaporte + SCI</button><button type="button" class="btn o" id="bInfSin">Informe sin CBF</button></div></section>
+   <section class="kpis" id="kpis"></section>
 
   <div class="grid2">
    <section class="card"><h3>Personal por departamento</h3><p class="sub">Según la compañía. Tocá un departamento para filtrar.</p>
@@ -157,6 +202,11 @@ dialog::backdrop{background:rgb(0 0 0/.55)}
    <div class="scroll"><table id="tbl"><thead></thead><tbody></tbody></table></div>
    <div class="empty hidden" id="tEmpty">No hay registros con estos filtros.</div>
   </section>
+ </div>
+
+ <div id="informe" class="hidden">
+  <div class="repbar noprint"><button type="button" class="btn sec" id="repVolver">← Volver al tablero</button><button type="button" class="btn" id="repPrint">Imprimir o guardar en PDF</button></div>
+  <div id="repBody"></div>
  </div>
 </main>
 
@@ -182,7 +232,7 @@ const lab = c => (CURSOS.find(x => x[0] === c) || [,c])[1];
 const pct = (a,b) => b ? Math.round(a/b*100) : 0;
 const sortEs = (a,b) => a.localeCompare(b,'es',{numeric:true});
 const store = { get(k){ try { return sessionStorage.getItem(k); } catch { return null; } }, set(k,v){ try { sessionStorage.setItem(k,v); } catch {} }, del(k){ try { sessionStorage.removeItem(k); } catch {} } };
-let CON = [], SIN = [], tab = 'con', sortK = 'nombre', sortDir = 1;
+let CON = [], SIN = [], tab = 'con', sortK = 'cia', sortDir = 1;
 const F = { dep:'', cia:'', cat:'', pas:'', ant:'', cur:'', pen:'', edad:'', q:'' };
 
 function edadDe(r){ const e = parseInt(r['Edad'],10); if (!isNaN(e)) return e;
@@ -313,9 +363,12 @@ function tabla(con, sin){
  const arr = tab==='con' ? con : sin, cols = COLS[tab];
  if (!cols.some(c => c[0]===sortK)) { sortK = 'nombre'; sortDir = 1; }
  filasTabla = [...arr].sort((a,b) => { const x = valor(a,sortK), y = valor(b,sortK);
-  return (typeof x==='number' && typeof y==='number' ? x-y : sortEs(String(x),String(y))) * sortDir; });
+  return (typeof x==='number' && typeof y==='number' ? x-y : sortEs(String(x),String(y))) * sortDir || sortEs(a.nombre, b.nombre); });
  $('#tbl thead').innerHTML = '<tr>' + cols.map(([k,l,,num]) => `<th data-s="${k}" class="${k===sortK?(sortDir>0?'asc':'desc'):''}" ${num?'style="text-align:right"':''}>${l}</th>`).join('') + '</tr>';
- $('#tbl tbody').innerHTML = filasTabla.map((x,i) => `<tr data-i="${i}" tabindex="0">${cols.map(([k,,f,num]) => `<td class="${num?'n':''}">${f ? f(x) : esc(x[k]) || '—'}</td>`).join('')}</tr>`).join('');
+ /* ordenada por compañía (lo predeterminado): una fila de título por compañía */
+ const porCia = sortK==='cia', nCia = {}; if (porCia) filasTabla.forEach(x => nCia[x.cia] = (nCia[x.cia]||0)+1);
+ $('#tbl tbody').innerHTML = filasTabla.map((x,i) => (porCia && (i===0 || filasTabla[i-1].cia!==x.cia) ? `<tr class="gh"><td colspan="${cols.length}">${esc(x.cia)} <span>· ${esc(x.dep===SD ? 'Sin departamento' : x.dep)} · ${nCia[x.cia]} persona${nCia[x.cia]===1?'':'s'}</span></td></tr>` : '')
+  + `<tr data-i="${i}" tabindex="0">${cols.map(([k,,f,num]) => `<td class="${num?'n':''}">${f ? f(x) : esc(x[k]) || '—'}</td>`).join('')}</tr>`).join('');
  $('#tEmpty').classList.toggle('hidden', filasTabla.length > 0);
  $('#tCount').textContent = `${filasTabla.length} registro${filasTabla.length===1?'':'s'}`;
 }
@@ -352,11 +405,236 @@ function fichaSin(x){
  <dl>${it('Teléfono', fmtTel(x.tel))}${it('Compañía (ubicación)', [x.ciu, x.dep].filter(v => v && v!==SD).join(', '))}${it('Registrado', x.fecha)}</dl></article>`;
 }
 
+/* ---- informes ----
+   Dos informes: el general (todo lo recolectado) y el de pasaporte + SCI.
+   El pasaporte se pregunta solo al personal con CBF, por eso todo lo de pasaporte se mide sobre ese personal. */
+let GEN = '';
+const tiene = (x, c) => x.real.includes(c);
+const pl = (n, s, p) => `${n} ${n===1 ? s : (p || s+'s')}`;
+const depNom = d => d===SD ? 'Sin departamento' : d;
+const fmtNum = v => String(v).replace('.', ',');
+const grupos = con => ({ ambos: con.filter(x => x.pas==='SI' && tiene(x,'SCI')), pasSinSci: con.filter(x => x.pas==='SI' && !tiene(x,'SCI')), sciSinPas: con.filter(x => x.pas!=='SI' && tiene(x,'SCI')) });
+function stats(con, sin){ const ce = con.filter(x => x.edad!==null), g = grupos(con);
+ return { con:con.length, sin:sin.length, tot:con.length+sin.length, pas:con.filter(x => x.pas==='SI').length, sci:con.filter(x => tiene(x,'SCI')).length,
+  ambos:g.ambos.length, pasSinSci:g.pasSinSci.length, sciSinPas:g.sciSinPas.length, ant:con.filter(x => x.ant==='SI').length,
+  edad: ce.length ? Math.round(ce.reduce((a,x) => a+x.edad,0)/ce.length) : null,
+  cur: con.length ? fmtNum((con.reduce((a,x) => a+x.real.length,0)/con.length).toFixed(1)) : '—',
+  cias: new Set([...con,...sin].map(x => x.cia).filter(c => c!==SD)).size }; }
+const cobertura = (con, cods = CURSOS.slice(1).map(c => c[0])) => cods.map(c => { const n = con.filter(x => tiene(x,c)).length; return { c, l:lab(c), n, p:pct(n,con.length) }; });
+const top = (arr, k, n, f = v => v) => { const m = arr.reduce((m,x) => (x[k]!==SD && (m[x[k]] = (m[x[k]]||0)+1), m), {});
+ return Object.entries(m).sort((a,b) => b[1]-a[1]).slice(0,n).map(([v,c]) => `${f(v)} (${c})`).join(', '); };
+const departamentos = () => [...new Set([...CON, ...SIN].map(x => x.dep))].map(dep => ({ dep, con: CON.filter(x => x.dep===dep), sin: SIN.filter(x => x.dep===dep) }))
+ .sort((a,b) => (a.dep===SD) - (b.dep===SD) || (b.con.length+b.sin.length) - (a.con.length+a.sin.length) || sortEs(a.dep,b.dep));
+const contacto = arr => arr.filter(x => !x.tel || !x.email).length;
+const ord = (a,b) => sortEs(depNom(a.dep), depNom(b.dep)) || sortEs(a.nombre, b.nombre);
+
+/* recomendaciones */
+function recsDep(con, sin, dep){ const s = stats(con, sin), r = [];
+ if (dep===SD) r.push('Completar el departamento y la ciudad de las compañías de estos registros para poder darles seguimiento.');
+ if (s.sin) { const c = top(sin,'cia',3); r.push(`Programar el CBF para ${pl(s.sin,'persona')} registrada${s.sin===1?'':'s'} sin el curso${c ? ` (principalmente ${c})` : ''}.`); }
+ if (s.con) { const b = cobertura(con).sort((a,b) => a.p-b.p).slice(0,2); r.push(`Cursos con menor avance: ${b.map(k => `${k.l} (${k.p}%)`).join(' y ')}. Incluirlos en la planificación del departamento.`); }
+ if (s.pasSinSci) r.push(`${pl(s.pasSinSci,'persona')} con pasaporte todavía no ${s.pasSinSci===1?'tiene':'tienen'} el SCI: priorizarlas en el próximo curso.`);
+ if (s.con >= 3 && pct(s.pas,s.con) < 30) r.push(`Impulsar el trámite de pasaporte: solo ${s.pas} de ${s.con} (${pct(s.pas,s.con)}%) lo tiene.`);
+ if (s.ant) r.push(`${pl(s.ant,'persona')} con antecedentes declarados: revisar su situación antes de convocatorias.`);
+ if (dep!==SD && s.con && s.con < 5) r.push(`Dotación con CBF reducida (${s.con}): reforzar el registro y la formación en el departamento.`);
+ if (s.edad !== null && s.edad >= 45) r.push(`Edad promedio alta (${s.edad} años): incorporar y formar personal joven.`);
+ const sd = contacto(con); if (sd) r.push(`Completar el teléfono o el correo de ${pl(sd,'persona')}.`);
+ return r.length ? r : ['Sin alertas: mantener el ritmo de capacitación.'];
+}
+function recsGen(deps){ const s = stats(CON, SIN), r = [];
+ if (s.sin) r.push(`Planificar cursos de CBF para ${pl(s.sin,'persona')} registrada${s.sin===1?'':'s'} sin el curso. Departamentos con más pendientes: ${top(SIN,'dep',3) || '—'}.`);
+ if (CON.length) r.push(`Cursos con menor cobertura en toda la División: ${cobertura(CON).sort((a,b) => a.p-b.p).slice(0,3).map(k => `${k.l} (${k.p}%)`).join(', ')}. Incluirlos en el próximo calendario de capacitaciones.`);
+ const bajos = deps.filter(d => d.dep!==SD && d.con.length >= 3).map(d => ({ d:d.dep, n:d.con.filter(x => x.pas==='SI').length, t:d.con.length })).sort((a,b) => pct(a.n,a.t)-pct(b.n,b.t)).slice(0,3);
+ if (bajos.length) r.push(`Departamentos con menor proporción de pasaportes: ${bajos.map(b => `${b.d} (${pct(b.n,b.t)}%)`).join(', ')}. Coordinar con sus compañías el trámite.`);
+ if (s.pas) r.push(`${pl(s.ambos,'persona')} ${s.ambos===1?'tiene':'tienen'} pasaporte y SCI; otras ${s.pasSinSci} con pasaporte todavía no hicieron el SCI (ver el informe de pasaporte + SCI).`);
+ if (s.ant) r.push(`${pl(s.ant,'persona')} con CBF declararon antecedentes: revisar cada caso.`);
+ const sd = [...CON, ...SIN].filter(x => x.dep===SD).length; if (sd) r.push(`${pl(sd,'registro')} sin departamento: completar la ubicación de sus compañías en la hoja.`);
+ const c = contacto(CON); if (c) r.push(`Completar el teléfono o el correo de ${pl(c,'persona')} con CBF.`);
+ return r.length ? r : ['Sin alertas generales.'];
+}
+function recsFoco(deps){ const g = grupos(CON), r = [];
+ if (g.pasSinSci.length) r.push(`Programar el curso SCI para ${pl(g.pasSinSci.length,'persona')} con pasaporte que todavía no lo ${g.pasSinSci.length===1?'tiene':'tienen'}: es la forma más rápida de ampliar el grupo. Departamentos con más casos: ${top(g.pasSinSci,'dep',3) || '—'}.`);
+ if (g.sciSinPas.length) r.push(`Acompañar el trámite de pasaporte de ${pl(g.sciSinPas.length,'persona')} que ya ${g.sciSinPas.length===1?'tiene':'tienen'} el SCI. Departamentos con más casos: ${top(g.sciSinPas,'dep',3) || '—'}.`);
+ const sinGrupo = deps.filter(d => d.dep!==SD && d.con.length && !grupos(d.con).ambos.length).map(d => d.dep);
+ if (sinGrupo.length) r.push(`Departamentos sin nadie con pasaporte y SCI: ${sinGrupo.join(', ')}. Conviene sumar al menos una persona por departamento.`);
+ const ant = g.ambos.filter(x => x.ant==='SI').length; if (ant) r.push(`${pl(ant,'persona')} del grupo declararon antecedentes: revisar su situación antes de convocarlas.`);
+ const c = contacto(g.ambos); if (c) r.push(`Completar el teléfono o el correo de ${pl(c,'persona')} del grupo, para poder convocarlas rápido.`);
+ if (g.ambos.length) { const b = cobertura(g.ambos).filter(k => k.c!=='SCI').sort((a,b) => a.p-b.p).slice(0,3); r.push(`Dentro del grupo, los cursos con menor avance son ${b.map(k => `${k.l} (${k.p}%)`).join(', ')}: considerarlos para completar su formación.`); }
+ return r.length ? r : ['Sin alertas.'];
+}
+
+/* piezas */
+const kp = (l, v, s = '', cls = '') => `<div class="rk ${cls}"><div class="l">${l}</div><div class="v">${v}</div><div class="s">${s}</div></div>`;
+const rbar = p => `<span class="rbar"><span style="width:${p}%"></span></span>`;
+const rt = (cab, filas, num = [], pie = null) => `<table class="rt"><thead><tr>${cab.map((c,i) => `<th${num.includes(i)?' class="n"':''}>${c}</th>`).join('')}</tr></thead>
+ <tbody>${filas.map(f => `<tr>${f.map((c,i) => `<td${num.includes(i)?' class="n"':''}>${c}</td>`).join('')}</tr>`).join('')}${pie ? `<tr class="tot">${pie.map((c,i) => `<td${num.includes(i)?' class="n"':''}>${c}</td>`).join('')}</tr>` : ''}</tbody></table>`;
+const tablaCob = con => rt(['Curso','Personas','%'], cobertura(con).sort((a,b) => b.n-a.n).map(k => [esc(k.l), k.n, `${k.p}%${rbar(k.p)}`]), [1,2]);
+const recs = (arr, tag = 'ul') => `<${tag} class="recs">${arr.map(r => `<li>${esc(r)}</li>`).join('')}</${tag}>`;
+const fechaHoy = () => { const d = new Date(), p = v => String(v).padStart(2,'0'); return `${p(d.getDate())}/${p(d.getMonth()+1)}/${d.getFullYear()} ${p(d.getHours())}:${p(d.getMinutes())}`; };
+const cabecera = titulo => `<header class="rh"><img src="${LOGO}" alt=""><div><div class="a">Comandancia Nacional - CBVP</div><div class="b">División de Incendios Forestales</div></div>
+ <div class="d"><h1>${titulo}</h1>Generado el ${fechaHoy()}${GEN ? `<br>Datos de la hoja al ${esc(GEN)}` : ''}</div></header>`;
+const siNo = v => v==='SI' ? '<b style="color:#b3261e">Sí</b>' : 'No';
+/* listas agrupadas por compañía: una fila de título por compañía (con su departamento si conDep) y sus personas por nombre */
+const rtGrp = (cab, arr, fila, num = [], conDep = true) => { const g = {}; arr.forEach(x => (g[x.cia] ||= []).push(x));
+ const ks = Object.keys(g).sort((a,b) => (a===SD) - (b===SD) || (conDep ? sortEs(depNom(g[a][0].dep), depNom(g[b][0].dep)) : 0) || sortEs(a,b));
+ const cel = (c,i,t) => `<${t}${num.includes(i)?' class="n"':''}>${c}</${t}>`;
+ return `<table class="rt"><thead><tr>${cab.map((c,i) => cel(c,i,'th')).join('')}</tr></thead><tbody>${ks.map(k =>
+  `<tr class="gh"><td colspan="${cab.length}">${esc(k)}${conDep ? ` <span>· ${esc(depNom(g[k][0].dep))}</span>` : ''} <span>· ${pl(g[k].length,'persona')}</span></td></tr>`
+  + g[k].sort((a,b) => sortEs(a.nombre,b.nombre)).map(x => `<tr>${fila(x).map((c,i) => cel(c,i,'td')).join('')}</tr>`).join('')).join('')}</tbody></table>`; };
+const listaPersonas = g => g.length ? rtGrp(['Nombre','Código','Edad','Categoría','Cursos','Antecedentes','Teléfono'], g,
+ x => [esc(x.nombre), esc(x.codigo) || '—', x.edad ?? '—', esc(x.cat) || '—', `${x.real.length} de ${CURSOS.length}`, siNo(x.ant), esc(fmtTel(x.tel)) || '—'], [2,4])
+ : '<p class="note">Nadie en este grupo.</p>';
+
+/* informe general */
+function informeGeneral(){
+ const s = stats(CON, SIN), deps = departamentos(), ce = CON.filter(x => x.edad!==null), n = (k,v) => CON.filter(x => x[k]===v).length;
+ return `<article class="rep">${cabecera('Resumen general del personal registrado')}
+ <section><h2>1. Resumen general</h2>
+  <div class="rks">${kp('Personal registrado', s.tot, `en ${pl(s.cias,'compañía')}`)}${kp('Con CBF', s.con, `${pct(s.con,s.tot)}% del total`)}${kp('Sin CBF', s.sin, 'candidatos a próximos cursos')}${kp('Departamentos', deps.filter(d => d.dep!==SD).length, 'con personal registrado')}
+  ${kp('Con pasaporte', s.pas, `${pct(s.pas,s.con)}% del personal con CBF`, 'y')}${kp('Pasaporte y SCI', s.ambos, `${pct(s.ambos,s.con)}% del personal con CBF`, 'y')}${kp('Edad promedio', s.edad ?? '—', s.edad ? 'años (con CBF)' : '')}${kp('Cursos por persona', s.cur, `promedio de ${CURSOS.length} (con CBF)`)}</div>
+  <div class="two"><div><h3>Avance de capacitaciones</h3><p class="note">Personal con CBF que realizó cada curso (${s.con} personas).</p>${s.con ? tablaCob(CON) : '<p class="note">Sin datos.</p>'}</div>
+  <div><h3>Perfil del personal con CBF</h3><p class="note">Sobre ${s.con} personas.</p>
+   ${rt(['Dato','Personas','%'], [['Categoría Activo', n('cat','Activo')], ['Categoría Combatiente', n('cat','Combatiente')], ['Con pasaporte', s.pas], ['Con antecedentes', s.ant]]
+     .map(([l,v]) => [l, v, `${pct(v,s.con)}%${rbar(pct(v,s.con))}`]), [1,2])}
+   <h4>Edades</h4>${rt(['Rango','Personas','%'], EDADES.map(([k,a,b]) => { const v = ce.filter(x => x.edad>=a && x.edad<=b).length; return [k, v, `${pct(v,ce.length)}%${rbar(pct(v,ce.length))}`]; }), [1,2])}</div></div>
+ </section>
+
+ <section class="brk"><h2>2. Comparativo por departamento</h2>
+  <p class="note">Ordenado por cantidad de personal registrado. "Cursos prom." es el promedio de cursos realizados por persona con CBF.</p>
+  ${rt(['Departamento','Registrados','Con CBF','Sin CBF','% con CBF','Con pasaporte','Pasaporte y SCI','Edad prom.','Cursos prom.','Compañías'],
+   deps.map(d => { const t = stats(d.con, d.sin); return [esc(depNom(d.dep)), t.tot, t.con, t.sin, `${pct(t.con,t.tot)}%`, t.pas, t.ambos, t.edad ?? '—', t.cur, t.cias]; }), [1,2,3,4,5,6,7,8,9],
+   ['Total', s.tot, s.con, s.sin, `${pct(s.con,s.tot)}%`, s.pas, s.ambos, s.edad ?? '—', s.cur, s.cias])}
+ </section>
+
+ <section class="brk"><h2>3. Seguimiento por departamento</h2>
+  <p class="note">Para cada departamento: situación, recomendaciones, avance de cursos y compañías.</p>
+  ${deps.map(d => { const t = stats(d.con, d.sin), cias = [...new Set([...d.con, ...d.sin].map(x => x.cia))].map(c => ({ c, con: d.con.filter(x => x.cia===c), sin: d.sin.filter(x => x.cia===c) }))
+    .sort((a,b) => (b.con.length+b.sin.length)-(a.con.length+a.sin.length) || sortEs(a.c,b.c));
+   return `<div class="dep"><h3>${esc(depNom(d.dep))} · ${pl(t.tot,'persona')} registrada${t.tot===1?'':'s'}</h3>
+   <div class="rks">${kp('Con CBF', t.con, `${pct(t.con,t.tot)}% del departamento`)}${kp('Sin CBF', t.sin, 'a capacitar')}${kp('Con pasaporte', t.pas, t.con ? `${pct(t.pas,t.con)}% del personal con CBF` : '', 'y')}${kp('Pasaporte y SCI', t.ambos, `edad prom. ${t.edad ?? '—'} · ${t.cur} cursos por persona`, 'y')}</div>
+   <h4>Recomendaciones</h4>${recs(recsDep(d.con, d.sin, d.dep))}
+   <div class="two"><div><h4>Avance de cursos</h4>${t.con ? tablaCob(d.con) : '<p class="note">Sin personal con CBF.</p>'}</div>
+   <div><h4>Compañías</h4>${rt(['Compañía','Con CBF','Sin CBF','Con pasaporte'], cias.map(c => [esc(c.c), c.con.length, c.sin.length, c.con.filter(x => x.pas==='SI').length]), [1,2,3])}</div></div></div>`; }).join('')}
+ </section>
+
+ <section class="brk"><h2>4. Personal sin CBF</h2>
+  <p class="note">${pl(s.sin,'persona')} registrada${s.sin===1?'':'s'} sin el curso de bombero forestal: son quienes deberían ir a los próximos cursos de CBF.</p>
+  ${s.sin ? rtGrp(['Nombre','Código','Teléfono','Registro'], SIN, x => [esc(x.nombre), esc(x.codigo) || '—', esc(fmtTel(x.tel)) || '—', esc(x.fecha) || '—']) : '<p class="note">No hay personal sin CBF.</p>'}
+ </section>
+
+ <section class="brk"><h2>5. Recomendaciones generales</h2>${recs(recsGen(deps), 'ol')}</section>
+ </article>`;
+}
+
+/* informe pasaporte + SCI */
+function informeFoco(){
+ const s = stats(CON, SIN), deps = departamentos().filter(d => d.con.length), g = grupos(CON);
+ return `<article class="rep">${cabecera('Personal con pasaporte y curso SCI')}
+ <section><h2>1. Resumen</h2>
+  <p>Del personal con CBF (${s.con} personas), <b>${s.pas}</b> cuenta con pasaporte y <b>${s.sci}</b> hizo el curso SCI.
+  <b>${pl(s.ambos,'persona')} ${s.ambos===1?'tiene':'tienen'} las dos cosas</b>: es el grupo que hoy puede convocarse a misiones fuera del país con formación en el Sistema de Comando de Incidentes.</p>
+  <p class="note">El pasaporte se pregunta solo al personal con CBF.</p>
+  <div class="rks">${kp('Pasaporte y SCI', s.ambos, `${pct(s.ambos,s.pas)}% de quienes tienen pasaporte`, 'y')}${kp('Con pasaporte', s.pas, `${pct(s.pas,s.con)}% del personal con CBF`)}${kp('Pasaporte, sin SCI', s.pasSinSci, 'priorizar en el próximo SCI')}${kp('SCI, sin pasaporte', s.sciSinPas, 'acompañar el trámite')}</div>
+ </section>
+
+ <section><h2>2. Por departamento</h2>
+  ${rt(['Departamento','Con CBF','Con pasaporte','Con SCI','Pasaporte y SCI','% del personal con CBF','Pasaporte, sin SCI','SCI, sin pasaporte'],
+   deps.map(d => { const t = stats(d.con, d.sin); return [esc(depNom(d.dep)), t.con, t.pas, t.sci, `<b>${t.ambos}</b>`, `${pct(t.ambos,t.con)}%${rbar(pct(t.ambos,t.con))}`, t.pasSinSci, t.sciSinPas]; }),
+   [1,2,3,4,5,6,7], ['Total', s.con, s.pas, s.sci, s.ambos, `${pct(s.ambos,s.con)}%`, s.pasSinSci, s.sciSinPas])}
+ </section>
+
+ <section class="brk"><h2>3. Personal con pasaporte y SCI · ${g.ambos.length}</h2>
+  <p class="note">Ordenado por departamento y nombre. "Cursos" cuenta todos los cursos realizados, incluido el CBF.</p>
+  ${listaPersonas(g.ambos)}
+  ${g.ambos.length ? `<h3>Otros cursos de este grupo</h3><p class="note">Cuántas de estas ${g.ambos.length} personas hizo cada curso.</p>${tablaCob(g.ambos)}` : ''}
+ </section>
+
+ <section class="brk"><h2>4. Con pasaporte, sin SCI · ${g.pasSinSci.length}</h2>
+  <p class="note">Tienen pasaporte pero les falta el SCI: con ese curso pasan al grupo principal.</p>${listaPersonas(g.pasSinSci)}
+ </section>
+
+ <section class="brk"><h2>5. Con SCI, sin pasaporte · ${g.sciSinPas.length}</h2>
+  <p class="note">Ya tienen el SCI: con el pasaporte pasan al grupo principal.</p>${listaPersonas(g.sciSinPas)}
+ </section>
+
+ <section class="brk"><h2>6. Recomendaciones</h2>${recs(recsFoco(departamentos()), 'ol')}</section>
+ </article>`;
+}
+
+/* informe sin CBF: dónde está el personal a capacitar */
+const COL_SIN = '#c99400', COL_CON = '#1f7a45';
+/* barras horizontales: filas = [{n, partes:[[valor,color,etiqueta]], txt}]; total = escala común (si no, la fila más grande) */
+const hbars = (filas, total) => { const max = total || Math.max(...filas.map(f => f.partes.reduce((a,p) => a+p[0],0)), 1);
+ return `<div class="rch">${filas.map(f => `<div class="rr"><span class="rn" title="${esc(f.n)}">${esc(f.n)}</span><span class="rtk">${f.partes.filter(p => p[0]).map(p => `<span style="width:${p[0]/max*100}%;background:${p[1]}" title="${esc(p[2])}: ${p[0]}"></span>`).join('')}</span><span class="rv">${f.txt}</span></div>`).join('')}</div>`; };
+const leyenda = `<div class="rleg"><span><i style="background:${COL_SIN}"></i>Sin CBF</span><span><i style="background:${COL_CON}"></i>Con CBF</span></div>`;
+function informeSin(){
+ const deps = departamentos().filter(d => d.sin.length).sort((a,b) => (a.dep===SD) - (b.dep===SD) || b.sin.length - a.sin.length || sortEs(a.dep,b.dep));
+ const tot = SIN.length + CON.length, cias = [...new Set(SIN.map(x => x.cia))].map(c => ({ c, dep: SIN.find(x => x.cia===c).dep, sin: SIN.filter(x => x.cia===c).length, con: CON.filter(x => x.cia===c).length }))
+  .sort((a,b) => b.sin - a.sin || sortEs(a.c,b.c));
+ const sede = d => { const m = {}; d.sin.forEach(x => { if (x.cia!==SD) m[x.cia] = (m[x.cia]||0)+1; }); const e = Object.entries(m).sort((a,b) => b[1]-a[1])[0]; return e ? `${e[0]} (${e[1]})` : '—'; };
+ const sinTel = SIN.filter(x => !digits(x.tel)).length;
+ const r = [];
+ if (deps.length) r.push(`Los departamentos con más personal sin CBF son ${deps.filter(d => d.dep!==SD).slice(0,3).map(d => `${d.dep} (${d.sin.length})`).join(', ')}: conviene programar ahí los primeros cursos de CBF.`);
+ const grandes = deps.filter(d => d.dep!==SD && d.sin.length >= 15); if (grandes.length) r.push(`Con 15 o más personas sin CBF, estos departamentos justifican un curso propio: ${grandes.map(d => `${d.dep} (sede sugerida: ${sede(d)})`).join('; ')}.`);
+ const chicos = deps.filter(d => d.dep!==SD && d.sin.length < 15); if (chicos.length) r.push(`Con menos de 15 personas sin CBF, conviene agrupar departamentos cercanos en un mismo curso: ${chicos.map(d => `${d.dep} (${d.sin.length})`).join(', ')}.`);
+ const prop = deps.filter(d => d.dep!==SD && d.con.length + d.sin.length >= 10).sort((a,b) => pct(b.sin.length, b.con.length+b.sin.length) - pct(a.sin.length, a.con.length+a.sin.length)).slice(0,3);
+ if (prop.length) r.push(`Donde la proporción sin CBF es más alta: ${prop.map(d => `${d.dep} (${pct(d.sin.length, d.con.length+d.sin.length)}% de su personal)`).join(', ')}. Ahí la falta de formación pesa más sobre la capacidad de respuesta.`);
+ const cg = cias.filter(c => c.c!==SD && c.sin >= 10); if (cg.length) r.push(`Compañías con 10 o más personas sin CBF, candidatas a recibir un curso en su sede: ${cg.map(c => `${c.c} (${c.sin})`).join(', ')}.`);
+ if (sinTel) r.push(`${pl(sinTel,'persona')} sin CBF no ${sinTel===1?'tiene':'tienen'} teléfono cargado: completarlo para poder convocarlas.`);
+ const sd = SIN.filter(x => x.dep===SD).length; if (sd) r.push(`${pl(sd,'registro')} sin departamento: completar la ubicación de sus compañías en la hoja.`);
+ return `<article class="rep">${cabecera('Personal sin curso de bombero forestal (CBF)')}
+ <section><h2>1. Resumen</h2>
+  <p>De ${tot} personas registradas, <b>${SIN.length} (${pct(SIN.length,tot)}%) todavía no tiene el CBF</b>. Este informe muestra dónde están, para decidir dónde programar los próximos cursos.</p>
+  <div class="rks">${kp('Sin CBF', SIN.length, `${pct(SIN.length,tot)}% del total registrado`, 'y')}${kp('Departamentos', deps.filter(d => d.dep!==SD).length, 'con personal sin CBF')}${kp('Compañías', cias.filter(c => c.c!==SD).length, 'con personal sin CBF')}
+  ${kp('Departamento con más', deps[0] ? esc(depNom(deps[0].dep)) : '—', deps[0] ? pl(deps[0].sin.length,'persona') : '', 'txt')}</div>
+ </section>
+
+ <section><h2>2. Por departamento</h2>
+  <div class="two"><div><h3>Cantidad sin CBF</h3><p class="note">Personas sin el curso en cada departamento.</p>
+   ${hbars(deps.map(d => ({ n: depNom(d.dep), partes: [[d.sin.length, COL_SIN, 'Sin CBF']], txt: d.sin.length })))}</div>
+  <div><h3>Proporción sin CBF</h3><p class="note">Del personal registrado en cada departamento, qué parte no tiene el CBF.</p>${leyenda}
+   ${hbars(deps.map(d => { const t = d.sin.length + d.con.length; return { n: depNom(d.dep), partes: [[d.sin.length, COL_SIN, 'Sin CBF'], [d.con.length, COL_CON, 'Con CBF']], txt: `${pct(d.sin.length,t)}%`, t }; })
+     .map(f => ({ ...f, partes: f.partes.map(p => [p[0]/f.t*100, p[1], p[2]]) })), 100)}</div></div>
+  <h3>Prioridad para cursos de CBF</h3><p class="note">Ordenado por cantidad de personas sin CBF. "Sede sugerida" es la compañía con más personas sin el curso en el departamento.</p>
+  ${rt(['#','Departamento','Sin CBF','Con CBF','% sin CBF','Compañías con sin CBF','Sede sugerida'],
+   deps.map((d,i) => [i+1, esc(depNom(d.dep)), `<b>${d.sin.length}</b>`, d.con.length, `${pct(d.sin.length, d.sin.length+d.con.length)}%`, new Set(d.sin.map(x => x.cia)).size, esc(sede(d))]), [0,2,3,4,5],
+   ['', 'Total', SIN.length, CON.length, `${pct(SIN.length,tot)}%`, cias.length, ''])}
+ </section>
+
+ <section class="brk"><h2>3. Por compañía</h2>
+  <h3>Las 20 compañías con más personal sin CBF</h3><p class="note">En la barra, la parte amarilla es el personal sin CBF y la verde el que ya lo tiene.</p>${leyenda}
+  ${hbars(cias.slice(0,20).map(c => ({ n: `${c.c} · ${depNom(c.dep)}`, partes: [[c.sin, COL_SIN, 'Sin CBF'], [c.con, COL_CON, 'Con CBF']], txt: `${c.sin} sin CBF` })))}
+ </section>
+
+ <section class="brk"><h2>4. Detalle por departamento</h2>
+  <p class="note">Para cada departamento: sus compañías y la lista de personas sin CBF.</p>
+  ${deps.map(d => { const cs = cias.filter(c => c.dep===d.dep), t = d.sin.length + d.con.length;
+   return `<div class="dep"><h3>${esc(depNom(d.dep))} · ${pl(d.sin.length,'persona')} sin CBF</h3>
+   <div class="rks">${kp('Sin CBF', d.sin.length, `${pct(d.sin.length,t)}% del departamento`, 'y')}${kp('Con CBF', d.con.length, `${pct(d.con.length,t)}% del departamento`)}${kp('Compañías', cs.length, 'con personal sin CBF')}${kp('Sede sugerida', esc(sede(d)), 'para un curso de CBF', 'txt')}</div>
+   <h4>Por compañía</h4>${leyenda}${hbars(cs.map(c => ({ n: c.c, partes: [[c.sin, COL_SIN, 'Sin CBF'], [c.con, COL_CON, 'Con CBF']], txt: `${c.sin} sin CBF` })))}
+   <h4>Personas sin CBF</h4>${rtGrp(['Nombre','Código','Ciudad','Teléfono','Registro'], d.sin,
+    x => [esc(x.nombre), esc(x.codigo) || '—', esc(x.ciu===SD ? '—' : x.ciu), esc(fmtTel(x.tel)) || '—', esc(x.fecha) || '—'], [], false)}</div>`; }).join('')}
+ </section>
+
+ <section class="brk"><h2>5. Recomendaciones</h2>${recs(r.length ? r : ['No hay personal sin CBF registrado.'], 'ol')}</section>
+ </article>`;
+}
+
+function verInforme(tipo){
+ if (tipo) $('#repBody').innerHTML = tipo==='foco' ? informeFoco() : tipo==='sin' ? informeSin() : informeGeneral();
+ $('#informe').classList.toggle('hidden', !tipo); $('#app').classList.toggle('hidden', !!tipo); scrollTo(0,0);
+}
+$('#bInfGen').addEventListener('click', () => verInforme('general'));
+$('#bInfFoco').addEventListener('click', () => verInforme('foco'));
+$('#bInfSin').addEventListener('click', () => verInforme('sin'));
+$('#repVolver').addEventListener('click', () => verInforme(''));
+$('#repPrint').addEventListener('click', () => print());
+
 /* ---- carga ---- */
 async function cargar(clave){
  const res = await fetch(`${CONFIG.SCRIPT_URL}?accion=datos&clave=${encodeURIComponent(clave)}`); const j = await res.json();
  if (!j.ok) throw new Error(j.error === 'clave' ? 'clave' : 'servidor');
- preparar(j); $('#upd').textContent = `Datos al ${j.generado || ''}`; return j;
+ preparar(j); GEN = j.generado || ''; $('#upd').textContent = `Datos al ${GEN}`; return j;
 }
 async function entrar(clave){
  const b = $('#bLogin'); b.disabled = true; b.textContent = 'Cargando…'; $('#lErr').textContent = '';
